@@ -4,6 +4,17 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Quote Generator</title>
+  <script>
+  const c = document.createElement('canvas');
+  c.width = 64; c.height = 64;
+  const ctx = c.getContext('2d');
+  ctx.font = '52px serif';
+  ctx.fillText('📜', 2, 52);
+  const link = document.createElement('link');
+  link.rel = 'icon';
+  link.href = c.toDataURL();
+  document.head.appendChild(link);
+</script>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
